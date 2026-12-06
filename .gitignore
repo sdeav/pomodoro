@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+._*
+
+# Xcode and Swift Package Manager
+xcuserdata/
+*.xcuserstate
+DerivedData/
+.build/
+build/
+
+# Local builds and diagnostics
+*.app/
+*.xcarchive/
+*.dSYM/
+*.dSYM.zip
+*.xcresult/
+*.trace/
+performance-reports/
+
+# Packaged releases
+/Pomodoro-*.zip
+/Pomodoro-*.zip.sha256

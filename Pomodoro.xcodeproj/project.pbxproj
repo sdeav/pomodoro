@@ -1,0 +1,615 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8A3B5C7D9E1F234560000020 /* PomodoroApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F234560000010 /* PomodoroApp.swift */; };
+		8A3B5C7D9E1F234560000021 /* TimerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F234560000011 /* TimerViewModel.swift */; };
+		8A3B5C7D9E1F234560000022 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F234560000012 /* ContentView.swift */; };
+		8A3B5C7D9E1F234560000023 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F234560000013 /* SettingsView.swift */; };
+		8A3B5C7D9E1F234560000025 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F234560000015 /* Assets.xcassets */; };
+		8A3B5C7D9E1F234560000026 /* SettingsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F234560000018 /* SettingsWindowController.swift */; };
+		8A3B5C7D9E1F234560000098 /* CountdownRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F234560000088 /* CountdownRing.swift */; };
+		8A3B5C7D9E1F23456000009A /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F23456000008A /* StatsView.swift */; };
+		8A3B5C7D9E1F23456000009B /* StatsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F23456000008B /* StatsWindowController.swift */; };
+		8A3B5C7D9E1F23456000009C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F23456000008C /* AppDelegate.swift */; };
+		8A3B5C7D9E1F23456000009E /* HotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F23456000009D /* HotkeyManager.swift */; };
+		8A3B5C7D9E1F2345600000B0 /* CompletionPanelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F2345600000B1 /* CompletionPanelController.swift */; };
+		8A3B5C7D9E1F2345600000B2 /* PomodoroCore in Frameworks */ = {isa = PBXBuildFile; productRef = 8A3B5C7D9E1F2345600000B3 /* PomodoroCore */; };
+		8A3B5C7D9E1F2345600000C1 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F2345600000C0 /* AppEnvironment.swift */; };
+		8A3B5C7D9E1F2345600000F3 /* MenuBarLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F2345600000F2 /* MenuBarLabel.swift */; };
+		8A3B5C7D9E1F2345600000F5 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 8A3B5C7D9E1F2345600000F4 /* LICENSE */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8A3B5C7D9E1F2345600000D8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8A3B5C7D9E1F234560000070 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8A3B5C7D9E1F234560000060;
+			remoteInfo = Pomodoro;
+		};
+		8A3B5C7D9E1F2345600000E8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8A3B5C7D9E1F234560000070 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8A3B5C7D9E1F234560000060;
+			remoteInfo = Pomodoro;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		8A3B5C7D9E1F234560000001 /* Pomodoro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pomodoro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A3B5C7D9E1F234560000010 /* PomodoroApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroApp.swift; sourceTree = "<group>"; };
+		8A3B5C7D9E1F234560000011 /* TimerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerViewModel.swift; sourceTree = "<group>"; };
+		8A3B5C7D9E1F234560000012 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8A3B5C7D9E1F234560000013 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8A3B5C7D9E1F234560000015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8A3B5C7D9E1F234560000016 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8A3B5C7D9E1F234560000017 /* Pomodoro.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Pomodoro.entitlements; sourceTree = "<group>"; };
+		8A3B5C7D9E1F234560000018 /* SettingsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindowController.swift; sourceTree = "<group>"; };
+		8A3B5C7D9E1F234560000088 /* CountdownRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountdownRing.swift; sourceTree = "<group>"; };
+		8A3B5C7D9E1F23456000008A /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		8A3B5C7D9E1F23456000008B /* StatsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsWindowController.swift; sourceTree = "<group>"; };
+		8A3B5C7D9E1F23456000008C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		8A3B5C7D9E1F23456000009D /* HotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyManager.swift; sourceTree = "<group>"; };
+		8A3B5C7D9E1F2345600000B1 /* CompletionPanelController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompletionPanelController.swift; sourceTree = "<group>"; };
+		8A3B5C7D9E1F2345600000C0 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		8A3B5C7D9E1F2345600000D1 /* PomodoroTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PomodoroTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A3B5C7D9E1F2345600000E1 /* PomodoroUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PomodoroUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A3B5C7D9E1F2345600000F2 /* MenuBarLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarLabel.swift; sourceTree = "<group>"; };
+		8A3B5C7D9E1F2345600000F4 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		8A3B5C7D9E1F2345600000D2 /* PomodoroTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = PomodoroTests; sourceTree = "<group>"; };
+		8A3B5C7D9E1F2345600000E2 /* PomodoroUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = PomodoroUITests; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8A3B5C7D9E1F234560000032 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A3B5C7D9E1F2345600000B2 /* PomodoroCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8A3B5C7D9E1F2345600000D4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8A3B5C7D9E1F2345600000E4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8A3B5C7D9E1F234560000002 = {
+			isa = PBXGroup;
+			children = (
+				8A3B5C7D9E1F234560000003 /* Pomodoro */,
+				8A3B5C7D9E1F2345600000D2 /* PomodoroTests */,
+				8A3B5C7D9E1F2345600000E2 /* PomodoroUITests */,
+				8A3B5C7D9E1F2345600000F4 /* LICENSE */,
+				8A3B5C7D9E1F234560000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8A3B5C7D9E1F234560000003 /* Pomodoro */ = {
+			isa = PBXGroup;
+			children = (
+				8A3B5C7D9E1F234560000010 /* PomodoroApp.swift */,
+				8A3B5C7D9E1F234560000011 /* TimerViewModel.swift */,
+				8A3B5C7D9E1F234560000012 /* ContentView.swift */,
+				8A3B5C7D9E1F234560000013 /* SettingsView.swift */,
+				8A3B5C7D9E1F234560000015 /* Assets.xcassets */,
+				8A3B5C7D9E1F234560000016 /* Info.plist */,
+				8A3B5C7D9E1F234560000017 /* Pomodoro.entitlements */,
+				8A3B5C7D9E1F234560000018 /* SettingsWindowController.swift */,
+				8A3B5C7D9E1F234560000088 /* CountdownRing.swift */,
+				8A3B5C7D9E1F23456000008A /* StatsView.swift */,
+				8A3B5C7D9E1F23456000008B /* StatsWindowController.swift */,
+				8A3B5C7D9E1F23456000008C /* AppDelegate.swift */,
+				8A3B5C7D9E1F23456000009D /* HotkeyManager.swift */,
+				8A3B5C7D9E1F2345600000B1 /* CompletionPanelController.swift */,
+				8A3B5C7D9E1F2345600000C0 /* AppEnvironment.swift */,
+				8A3B5C7D9E1F2345600000F2 /* MenuBarLabel.swift */,
+			);
+			path = Pomodoro;
+			sourceTree = "<group>";
+		};
+		8A3B5C7D9E1F234560000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8A3B5C7D9E1F234560000001 /* Pomodoro.app */,
+				8A3B5C7D9E1F2345600000D1 /* PomodoroTests.xctest */,
+				8A3B5C7D9E1F2345600000E1 /* PomodoroUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8A3B5C7D9E1F234560000060 /* Pomodoro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A3B5C7D9E1F234560000050 /* Build configuration list for PBXNativeTarget "Pomodoro" */;
+			buildPhases = (
+				8A3B5C7D9E1F234560000030 /* Sources */,
+				8A3B5C7D9E1F234560000031 /* Resources */,
+				8A3B5C7D9E1F234560000032 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Pomodoro;
+			packageProductDependencies = (
+				8A3B5C7D9E1F2345600000B3 /* PomodoroCore */,
+			);
+			productName = Pomodoro;
+			productReference = 8A3B5C7D9E1F234560000001 /* Pomodoro.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8A3B5C7D9E1F2345600000D0 /* PomodoroTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A3B5C7D9E1F2345600000DA /* Build configuration list for PBXNativeTarget "PomodoroTests" */;
+			buildPhases = (
+				8A3B5C7D9E1F2345600000D3 /* Sources */,
+				8A3B5C7D9E1F2345600000D4 /* Frameworks */,
+				8A3B5C7D9E1F2345600000D5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8A3B5C7D9E1F2345600000D9 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				8A3B5C7D9E1F2345600000D2 /* PomodoroTests */,
+			);
+			name = PomodoroTests;
+			packageProductDependencies = (
+			);
+			productName = PomodoroTests;
+			productReference = 8A3B5C7D9E1F2345600000D1 /* PomodoroTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8A3B5C7D9E1F2345600000E0 /* PomodoroUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A3B5C7D9E1F2345600000EA /* Build configuration list for PBXNativeTarget "PomodoroUITests" */;
+			buildPhases = (
+				8A3B5C7D9E1F2345600000E3 /* Sources */,
+				8A3B5C7D9E1F2345600000E4 /* Frameworks */,
+				8A3B5C7D9E1F2345600000E5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8A3B5C7D9E1F2345600000E9 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				8A3B5C7D9E1F2345600000E2 /* PomodoroUITests */,
+			);
+			name = PomodoroUITests;
+			packageProductDependencies = (
+			);
+			productName = PomodoroUITests;
+			productReference = 8A3B5C7D9E1F2345600000E1 /* PomodoroUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8A3B5C7D9E1F234560000070 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					8A3B5C7D9E1F234560000060 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					8A3B5C7D9E1F2345600000D0 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 8A3B5C7D9E1F234560000060;
+					};
+					8A3B5C7D9E1F2345600000E0 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 8A3B5C7D9E1F234560000060;
+					};
+				};
+			};
+			buildConfigurationList = 8A3B5C7D9E1F234560000051 /* Build configuration list for PBXProject "Pomodoro" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8A3B5C7D9E1F234560000002;
+			packageReferences = (
+				8A3B5C7D9E1F2345600000B4 /* XCLocalSwiftPackageReference "PomodoroCore" */,
+			);
+			productRefGroup = 8A3B5C7D9E1F234560000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8A3B5C7D9E1F234560000060 /* Pomodoro */,
+				8A3B5C7D9E1F2345600000D0 /* PomodoroTests */,
+				8A3B5C7D9E1F2345600000E0 /* PomodoroUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8A3B5C7D9E1F234560000031 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A3B5C7D9E1F234560000025 /* Assets.xcassets in Resources */,
+				8A3B5C7D9E1F2345600000F5 /* LICENSE in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8A3B5C7D9E1F2345600000D5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8A3B5C7D9E1F2345600000E5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8A3B5C7D9E1F234560000030 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A3B5C7D9E1F234560000020 /* PomodoroApp.swift in Sources */,
+				8A3B5C7D9E1F234560000021 /* TimerViewModel.swift in Sources */,
+				8A3B5C7D9E1F234560000022 /* ContentView.swift in Sources */,
+				8A3B5C7D9E1F234560000023 /* SettingsView.swift in Sources */,
+				8A3B5C7D9E1F234560000026 /* SettingsWindowController.swift in Sources */,
+				8A3B5C7D9E1F234560000098 /* CountdownRing.swift in Sources */,
+				8A3B5C7D9E1F23456000009A /* StatsView.swift in Sources */,
+				8A3B5C7D9E1F23456000009B /* StatsWindowController.swift in Sources */,
+				8A3B5C7D9E1F23456000009C /* AppDelegate.swift in Sources */,
+				8A3B5C7D9E1F23456000009E /* HotkeyManager.swift in Sources */,
+				8A3B5C7D9E1F2345600000B0 /* CompletionPanelController.swift in Sources */,
+				8A3B5C7D9E1F2345600000C1 /* AppEnvironment.swift in Sources */,
+				8A3B5C7D9E1F2345600000F3 /* MenuBarLabel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8A3B5C7D9E1F2345600000D3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8A3B5C7D9E1F2345600000E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8A3B5C7D9E1F2345600000D9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8A3B5C7D9E1F234560000060 /* Pomodoro */;
+			targetProxy = 8A3B5C7D9E1F2345600000D8 /* PBXContainerItemProxy */;
+		};
+		8A3B5C7D9E1F2345600000E9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8A3B5C7D9E1F234560000060 /* Pomodoro */;
+			targetProxy = 8A3B5C7D9E1F2345600000E8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		8A3B5C7D9E1F234560000040 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Pomodoro/Pomodoro.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Pomodoro/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.Pomodoro;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8A3B5C7D9E1F234560000041 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Pomodoro/Pomodoro.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Pomodoro/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.Pomodoro;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8A3B5C7D9E1F234560000042 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8A3B5C7D9E1F234560000043 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		8A3B5C7D9E1F2345600000D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.PomodoroTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pomodoro.app/Contents/MacOS/Pomodoro";
+			};
+			name = Debug;
+		};
+		8A3B5C7D9E1F2345600000D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.PomodoroTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pomodoro.app/Contents/MacOS/Pomodoro";
+			};
+			name = Release;
+		};
+		8A3B5C7D9E1F2345600000E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.PomodoroUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Pomodoro;
+			};
+			name = Debug;
+		};
+		8A3B5C7D9E1F2345600000E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.PomodoroUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Pomodoro;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8A3B5C7D9E1F234560000050 /* Build configuration list for PBXNativeTarget "Pomodoro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A3B5C7D9E1F234560000040 /* Debug */,
+				8A3B5C7D9E1F234560000041 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8A3B5C7D9E1F234560000051 /* Build configuration list for PBXProject "Pomodoro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A3B5C7D9E1F234560000042 /* Debug */,
+				8A3B5C7D9E1F234560000043 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8A3B5C7D9E1F2345600000DA /* Build configuration list for PBXNativeTarget "PomodoroTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A3B5C7D9E1F2345600000D6 /* Debug */,
+				8A3B5C7D9E1F2345600000D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8A3B5C7D9E1F2345600000EA /* Build configuration list for PBXNativeTarget "PomodoroUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A3B5C7D9E1F2345600000E6 /* Debug */,
+				8A3B5C7D9E1F2345600000E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		8A3B5C7D9E1F2345600000B4 /* XCLocalSwiftPackageReference "PomodoroCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = PomodoroCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8A3B5C7D9E1F2345600000B3 /* PomodoroCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PomodoroCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 8A3B5C7D9E1F234560000070 /* Project object */;
+}
